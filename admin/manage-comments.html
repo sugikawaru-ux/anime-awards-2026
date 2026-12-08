@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quản Lý Bình Luận & Đánh Giá | ADMIN 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Orbitron:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/admin.css" />
+</head>
+<body>
+  <div class="admin-layout" id="adminShell">
+    <aside class="admin-sidebar">
+      <a href="../index.html" class="brand">
+        <span class="brand__badge">AA26</span>
+        <div class="brand__text">
+          <span class="brand__name">ADMIN PANEL</span>
+          <span class="brand__year">2026</span>
+        </div>
+      </a>
+      <nav class="admin-nav">
+        <a href="dashboard.html" class="admin-nav__link">Dashboard</a>
+        <a href="manage-anime.html" class="admin-nav__link">Quản lý Anime & Mùa</a>
+        <a href="manage-users.html" class="admin-nav__link">Quản lý Tài khoản</a>
+        <a href="manage-comments.html" class="admin-nav__link active">Bình luận & Đánh giá</a>
+        <a href="manage-support.html" class="admin-nav__link">Hỗ trợ & Liên hệ</a>
+        <a href="manage-content.html" class="admin-nav__link">Nội dung Giới thiệu</a>
+      </nav>
+      <div style="margin-top: auto; display: flex; flex-direction: column; gap: 8px;">
+        <a href="../index.html" class="btn btn--outline btn--sm">← Về Trang chủ</a>
+        <button type="button" class="btn btn--neon btn--sm" id="adminLogoutBtn">Đăng xuất</button>
+      </div>
+    </aside>
+
+    <main class="admin-main">
+      <div class="admin-topbar">
+        <div>
+          <span class="section__tag">MODERATION</span>
+          <h1 class="admin-topbar__title">Quản Lý Bình Luận, Báo Cáo & Theo Dõi Đánh Giá</h1>
+        </div>
+        <span id="adminIdentityBadge" class="pill">ADMIN</span>
+      </div>
+
+      <div class="info-card" style="margin-bottom: 24px;">
+        <h2 style="font-size: 1.1rem; margin-bottom: 12px;">Danh Sách Bình Luận & Báo Cáo Vi Phạm</h2>
+        <div class="ranking-table-wrap">
+          <table class="ranking-table" style="min-width: 100%;">
+            <thead>
+              <tr>
+                <th>Anime ID</th>
+                <th>Người bình luận</th>
+                <th>Nội dung</th>
+                <th>Báo cáo</th>
+                <th>Thao tác</th>
+              </tr>
+            </thead>
+            <tbody id="adminCommentsTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="info-card">
+        <h2 style="font-size: 1.1rem; margin-bottom: 12px;">Theo Dõi Lượt Đánh Giá (1 - 10)</h2>
+        <div class="ranking-table-wrap">
+          <table class="ranking-table" style="min-width: 100%;">
+            <thead>
+              <tr>
+                <th>Anime ID</th>
+                <th>User ID</th>
+                <th>Điểm chấm</th>
+              </tr>
+            </thead>
+            <tbody id="adminRatingsTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+  <script type="module" src="../js/admin.js"></script>
+</body>
+</html>
