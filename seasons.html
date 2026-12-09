@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seasonal Anime 2026 | ANIME AWARDS 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Orbitron:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar" id="mainNavbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="brand">
+        <span class="brand__badge">AA26</span>
+        <div class="brand__text">
+          <span class="brand__name">ANIME AWARDS</span>
+          <span class="brand__year">2026</span>
+        </div>
+      </a>
+
+      <button type="button" class="nav-toggle" id="navToggle" aria-label="Mở menu điều hướng" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Điều hướng chính">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about-me.html" class="nav-link">About Me</a></li>
+          <li><a href="about-school.html" class="nav-link">About School</a></li>
+          <li><a href="seasons.html" class="nav-link active">Seasonal Anime</a></li>
+          <li><a href="explore.html" class="nav-link">Explore</a></li>
+          <li><a href="ranking.html" class="nav-link">Ranking</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="nav-auth" id="navAuthArea">
+          <a href="login.html" class="btn btn--neon" id="loginNavBtn">Đăng nhập</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <span class="pill">SEASONAL LINEUP 2026</span>
+        <h1 class="page-header__title">Anime Theo Mùa Năm 2026</h1>
+        <p class="page-header__desc">
+          Theo dõi danh sách anime từng mùa Winter, Spring, Summer và Fall 2026, đồng bộ trực tiếp từ Firestore và trang quản trị Admin.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="tab-bar" id="seasonTabs" role="tablist" aria-label="Chọn mùa anime 2026">
+          <button type="button" class="tab-btn is-active" data-season="Winter 2026">Winter 2026</button>
+          <button type="button" class="tab-btn" data-season="Spring 2026">Spring 2026</button>
+          <button type="button" class="tab-btn" data-season="Summer 2026">Summer 2026</button>
+          <button type="button" class="tab-btn" data-season="Fall 2026">Fall 2026</button>
+        </div>
+
+        <div class="filter-panel" style="margin-bottom: 18px;">
+          <select id="seasonGenreSelect" class="select-control" aria-label="Lọc thể loại theo mùa">
+            <option value="ALL">Tất cả thể loại</option>
+          </select>
+
+          <select id="seasonStudioSelect" class="select-control" aria-label="Lọc NSX theo mùa">
+            <option value="ALL">Tất cả NSX / Studio</option>
+          </select>
+
+          <select id="seasonSortSelect" class="select-control" aria-label="Sắp xếp danh sách theo mùa">
+            <option value="rating_desc">Điểm đánh giá cao nhất</option>
+            <option value="votes_desc">Bình chọn nhiều nhất</option>
+            <option value="title_asc">Tên A → Z</option>
+          </select>
+        </div>
+
+        <div class="results-meta">
+          <h2 id="activeSeasonTitle" style="font-size: 1.25rem; font-weight: 800; margin: 0;">
+            Danh Sách Anime — Winter 2026
+          </h2>
+          <span id="seasonCountText">Đang tải danh sách...</span>
+        </div>
+
+        <div class="anime-grid" id="seasonAnimeGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__bottom">
+      <p>© 2026 ANIME AWARDS 2026 — Danh sách anime theo mùa năm 2026.</p>
+    </div>
+  </footer>
+
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script type="module" src="js/navigation.js"></script>
+  <script type="module" src="js/seasons.js"></script>
+</body>
+</html>
