@@ -12,7 +12,7 @@ import { getFirestore } from "https://www.gstatic.com/firebasejs/10.14.1/firebas
  * Firebase Console -> Project settings -> Your apps -> Web app
  */
 const firebaseConfig = {
-  apiKey: "AIzaSyDmGhN7elaUTolMTJq4oTWQA3M6noe37TI",
+  apiKey: "in gerenal firebase",
   authDomain: "duanma-f7340.firebaseapp.com",
   projectId: "duanma-f7340",
   storageBucket: "duanma-f7340.firebasestorage.app",
