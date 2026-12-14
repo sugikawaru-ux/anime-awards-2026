@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hồ Sơ Cá Nhân | ANIME AWARDS 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Orbitron:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/auth.css" />
+</head>
+<body>
+  <header class="navbar" id="mainNavbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="brand">
+        <span class="brand__badge">AA26</span>
+        <div class="brand__text">
+          <span class="brand__name">ANIME AWARDS</span>
+          <span class="brand__year">2026</span>
+        </div>
+      </a>
+      <button type="button" class="nav-toggle" id="navToggle" aria-label="Mở menu điều hướng" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-menu" id="navMenu" aria-label="Điều hướng chính">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about-me.html" class="nav-link">About Me</a></li>
+          <li><a href="about-school.html" class="nav-link">About School</a></li>
+          <li><a href="seasons.html" class="nav-link">Seasonal Anime</a></li>
+          <li><a href="explore.html" class="nav-link">Explore</a></li>
+          <li><a href="ranking.html" class="nav-link">Ranking</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="nav-auth" id="navAuthArea">
+          <a href="login.html" class="btn btn--neon" id="loginNavBtn">Đăng nhập</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <span class="pill">USER PROFILE</span>
+        <h1 class="page-header__title">Hồ Sơ Người Dùng</h1>
+        <p class="page-header__desc">
+          Xem thông tin tài khoản, anime yêu thích, lịch sử đánh giá và lịch sử bình luận của bạn.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container profile-grid" id="profileContent">
+        <aside class="info-card">
+          <div class="avatar-frame">
+            <img
+              id="profileAvatar"
+              src="https://placehold.co/320x320/131324/00f5d4?text=USER"
+              alt="Ảnh đại diện người dùng"
+            />
+          </div>
+          <h2 id="profileUsername" style="font-size: 1.25rem; font-weight: 800;">Khách</h2>
+          <p id="profileEmail" style="color: var(--text-secondary); font-size: 0.88rem; margin-top: 4px;">
+            Chưa đăng nhập
+          </p>
+          <p id="profileVerifyBadge" style="color: var(--accent-cyan); font-size: 0.82rem; margin-top: 8px;"></p>
+
+          <div style="margin-top: 18px; display: flex; flex-direction: column; gap: 10px;">
+            <a href="login.html" class="btn btn--primary btn--sm" id="profileLoginLink">Đăng nhập tài khoản</a>
+            <button type="button" class="btn btn--outline btn--sm" id="profileLogoutBtn" style="display: none;">
+              Đăng xuất
+            </button>
+          </div>
+        </aside>
+
+        <div class="profile-tabs-section">
+          <div class="info-card">
+            <span class="section__tag">FAVORITES</span>
+            <h2 class="section__title" style="font-size: 1.2rem;">Anime Yêu Thích</h2>
+            <div class="activity-list" id="favoriteAnimeList"></div>
+          </div>
+
+          <div class="info-card">
+            <span class="section__tag">RATING HISTORY</span>
+            <h2 class="section__title" style="font-size: 1.2rem;">Lịch Sử Đánh Giá</h2>
+            <div class="activity-list" id="ratingHistoryList"></div>
+          </div>
+
+          <div class="info-card">
+            <span class="section__tag">COMMENT HISTORY</span>
+            <h2 class="section__title" style="font-size: 1.2rem;">Lịch Sử Bình Luận</h2>
+            <div class="activity-list" id="commentHistoryList"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__bottom">
+      <p>© 2026 ANIME AWARDS 2026 — Hồ sơ thành viên.</p>
+    </div>
+  </footer>
+
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script type="module" src="js/navigation.js"></script>
+  <script type="module" src="js/profile.js"></script>
+</body>
+</html>

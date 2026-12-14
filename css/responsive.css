@@ -1,0 +1,255 @@
+/* ==========================================================================
+   css/responsive.css - Tối ưu giao diện Responsive cho Desktop, Tablet & Mobile
+   Dự án: ANIME AWARDS 2026
+   ========================================================================== */
+
+/* 1. Màn hình Laptop nhỏ & Tablet ngang (<= 1120px) */
+@media (max-width: 1120px) {
+  .container {
+    padding-inline: 18px;
+  }
+
+  .nav-menu {
+    gap: 12px;
+  }
+
+  .nav-link {
+    padding: 7px 9px;
+    font-size: 0.84rem;
+  }
+
+  .anime-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+  }
+}
+
+/* 2. Tablet dọc (<= 900px) */
+@media (max-width: 900px) {
+  .hero {
+    padding: 48px 0 42px;
+  }
+
+  .hero__grid {
+    grid-template-columns: 1fr;
+    gap: 26px;
+  }
+
+  .hero__desc {
+    max-width: 100%;
+  }
+
+  .anime-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .section {
+    padding: 44px 0;
+  }
+
+  .section__header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  /* Khung chi tiết anime, hồ sơ & giới thiệu */
+  .detail-layout,
+  .profile-showcase,
+  .profile-grid,
+  .ranking-panels {
+    grid-template-columns: 1fr;
+  }
+
+  .detail-poster-card {
+    max-width: 360px;
+    margin-inline: auto;
+  }
+
+  /* Thanh lọc trang Explore */
+  .filter-panel {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  /* Khu vực Admin */
+  .admin-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-sidebar {
+    border-right: none;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+
+  .admin-nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .admin-nav__link {
+    border-left: none;
+    border: 1px solid var(--border-subtle);
+    font-size: 0.82rem;
+    padding: 8px 11px;
+  }
+
+  .admin-nav__link.active {
+    border-left: none;
+    border-color: var(--accent-cyan);
+  }
+
+  .admin-grid-2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 3. Menu Mobile & Điện thoại cỡ vừa (<= 820px) */
+@media (max-width: 820px) {
+  .nav-toggle {
+    display: flex;
+  }
+
+  .nav-menu {
+    position: fixed;
+    top: 72px;
+    left: 0;
+    right: 0;
+    max-height: calc(100vh - 72px);
+    overflow-y: auto;
+    background: rgba(8, 8, 16, 0.98);
+    backdrop-filter: blur(16px);
+    border-bottom: 1px solid var(--border-subtle);
+    flex-direction: column;
+    align-items: stretch;
+    padding: 18px 20px 26px;
+    gap: 16px;
+    transform: translateY(-120%);
+    opacity: 0;
+    pointer-events: none;
+    transition: transform var(--transition), opacity var(--transition);
+  }
+
+  .nav-menu.is-open {
+    transform: translateY(0);
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .nav-list {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 4px;
+  }
+
+  .nav-link {
+    display: block;
+    padding: 11px 12px;
+    font-size: 0.94rem;
+  }
+
+  .nav-link.active::after {
+    display: none;
+  }
+
+  .nav-auth {
+    padding-top: 10px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .nav-auth .btn,
+  .nav-auth .user-chip {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .footer__grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
+
+/* 4. Điện thoại nhỏ (<= 560px) */
+@media (max-width: 560px) {
+  .navbar__inner {
+    min-height: 64px;
+  }
+
+  .nav-menu {
+    top: 64px;
+    max-height: calc(100vh - 64px);
+  }
+
+  .brand__name {
+    font-size: 0.82rem;
+  }
+
+  .hero__actions {
+    flex-direction: column;
+  }
+
+  .hero__actions .btn {
+    width: 100%;
+  }
+
+  .anime-grid,
+  .info-list,
+  .detail-meta-grid,
+  .filter-panel,
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .genre-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .score-box {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .score-box > div:last-child {
+    text-align: left !important;
+  }
+
+  .score-btn {
+    width: 34px;
+    height: 34px;
+    font-size: 0.84rem;
+  }
+
+  .reply-form {
+    flex-direction: column;
+  }
+
+  .auth-card {
+    padding: 22px 18px;
+  }
+
+  .admin-main {
+    padding: 18px 14px;
+  }
+
+  .toast-container {
+    left: 14px;
+    right: 14px;
+    bottom: 14px;
+  }
+
+  .toast {
+    width: 100%;
+  }
+}
+
+/* 5. Hỗ trợ giảm chuyển động cho thiết bị bật Reduce Motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

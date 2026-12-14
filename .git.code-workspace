@@ -1,0 +1,10 @@
+{
+	"folders": [
+		{
+			"path": ".git"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "css"
+	}
+}

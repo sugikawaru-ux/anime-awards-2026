@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Explore Anime 2026 | ANIME AWARDS 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Orbitron:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar" id="mainNavbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="brand">
+        <span class="brand__badge">AA26</span>
+        <div class="brand__text">
+          <span class="brand__name">ANIME AWARDS</span>
+          <span class="brand__year">2026</span>
+        </div>
+      </a>
+
+      <button type="button" class="nav-toggle" id="navToggle" aria-label="Mở menu điều hướng" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Điều hướng chính">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about-me.html" class="nav-link">About Me</a></li>
+          <li><a href="about-school.html" class="nav-link">About School</a></li>
+          <li><a href="seasons.html" class="nav-link">Seasonal Anime</a></li>
+          <li><a href="explore.html" class="nav-link active">Explore</a></li>
+          <li><a href="ranking.html" class="nav-link">Ranking</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="nav-auth" id="navAuthArea">
+          <a href="login.html" class="btn btn--neon" id="loginNavBtn">Đăng nhập</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <span class="pill">SEARCH & FILTER</span>
+        <h1 class="page-header__title">Khám Phá Anime 2026</h1>
+        <p class="page-header__desc">
+          Tìm kiếm theo tên, lọc theo thể loại hoặc mùa phát hành, và sắp xếp theo điểm đánh giá hoặc lượt bình chọn.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-panel">
+          <input
+            type="search"
+            id="searchInput"
+            class="input-control"
+            placeholder="Tìm tên anime..."
+            aria-label="Tìm kiếm anime"
+          />
+
+          <select id="genreSelect" class="select-control" aria-label="Lọc theo thể loại">
+            <option value="ALL">Tất cả thể loại</option>
+            <option value="Action">Action</option>
+            <option value="Adventure">Adventure</option>
+            <option value="Comedy">Comedy</option>
+            <option value="Drama">Drama</option>
+            <option value="Fantasy">Fantasy</option>
+            <option value="Romance">Romance</option>
+            <option value="Horror">Horror</option>
+            <option value="Isekai">Isekai</option>
+            <option value="Sports">Sports</option>
+            <option value="Sci-Fi">Sci-Fi</option>
+            <option value="Mystery">Mystery</option>
+            <option value="Slice of Life">Slice of Life</option>
+          </select>
+
+          <select id="seasonSelect" class="select-control" aria-label="Lọc theo mùa">
+            <option value="ALL">Tất cả mùa 2026</option>
+            <option value="Winter 2026">Winter 2026</option>
+            <option value="Spring 2026">Spring 2026</option>
+            <option value="Summer 2026">Summer 2026</option>
+            <option value="Fall 2026">Fall 2026</option>
+          </select>
+
+          <select id="sortSelect" class="select-control" aria-label="Sắp xếp anime">
+            <option value="rating_desc">Điểm đánh giá cao nhất</option>
+            <option value="votes_desc">Bình chọn nhiều nhất</option>
+            <option value="title_asc">Tên A → Z</option>
+          </select>
+
+          <button type="button" id="resetFilterBtn" class="btn btn--outline">Đặt lại</button>
+        </div>
+
+        <div class="results-meta">
+          <span id="exploreCountText">Đang tải danh sách...</span>
+          <button type="button" id="shareFilterToastBtn" class="btn btn--outline btn--sm">Lưu trạng thái lọc</button>
+        </div>
+
+        <div class="anime-grid" id="exploreAnimeGrid"></div>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section__header">
+          <div>
+            <span class="section__tag">OFFICIAL STREAMING</span>
+            <h2 class="section__title">Nền Tảng Xem Anime Tiêu Biểu</h2>
+          </div>
+        </div>
+        <div class="platform-grid" id="explorePlatformsGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__bottom">
+      <p>© 2026 ANIME AWARDS 2026 — Khám phá & lọc anime theo tiêu chí.</p>
+    </div>
+  </footer>
+
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script type="module" src="js/navigation.js"></script>
+  <script type="module" src="js/explore.js"></script>
+</body>
+</html>

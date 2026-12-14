@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chỉnh Sửa Nội Dung Giới Thiệu | ADMIN 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Orbitron:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/admin.css" />
+</head>
+<body>
+  <div class="admin-layout" id="adminShell">
+    <aside class="admin-sidebar">
+      <a href="../index.html" class="brand">
+        <span class="brand__badge">AA26</span>
+        <div class="brand__text">
+          <span class="brand__name">ADMIN PANEL</span>
+          <span class="brand__year">2026</span>
+        </div>
+      </a>
+      <nav class="admin-nav">
+        <a href="dashboard.html" class="admin-nav__link">Dashboard</a>
+        <a href="manage-anime.html" class="admin-nav__link">Quản lý Anime & Mùa</a>
+        <a href="manage-users.html" class="admin-nav__link">Quản lý Tài khoản</a>
+        <a href="manage-comments.html" class="admin-nav__link">Bình luận & Đánh giá</a>
+        <a href="manage-support.html" class="admin-nav__link">Hỗ trợ & Liên hệ</a>
+        <a href="manage-content.html" class="admin-nav__link active">Nội dung Giới thiệu</a>
+      </nav>
+      <div style="margin-top: auto; display: flex; flex-direction: column; gap: 8px;">
+        <a href="dashboard.html" class="btn btn--outline btn--sm">← Về Dashboard</a>
+        <a href="../index.html" class="btn btn--outline btn--sm">← Về Trang chủ</a>
+        <button type="button" class="btn btn--neon btn--sm" id="adminLogoutBtn">Đăng xuất</button>
+      </div>
+    </aside>
+
+    <main class="admin-main">
+      <div class="admin-topbar">
+        <div>
+          <span class="section__tag">SITE CONTENT</span>
+          <h1 class="admin-topbar__title">Chỉnh Sửa Giới Thiệu Bản Thân & Trường Học</h1>
+        </div>
+        <span id="adminIdentityBadge" class="pill">ADMIN</span>
+      </div>
+
+      <div class="ranking-panels">
+        <div class="info-card">
+          <h2 style="font-size: 1.15rem; margin-bottom: 12px;">Thông Tin Bản Thân (About Me)</h2>
+          <form id="adminAboutMeForm" class="form-stack" style="margin-top: 0;">
+            <div class="form-group">
+              <label for="meFullName">Họ và tên</label>
+              <input type="text" id="meFullName" class="input-control" required />
+            </div>
+            <div class="form-group">
+              <label for="meStudentId">Mã sinh viên</label>
+              <input type="text" id="meStudentId" class="input-control" required />
+            </div>
+            <div class="form-group">
+              <label for="meClass">Lớp & Ngành học</label>
+              <input type="text" id="meClass" class="input-control" required />
+            </div>
+            <div class="form-group">
+              <label for="meReason">Lý do chọn đề tài</label>
+              <textarea id="meReason" class="input-control" rows="4"></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--sm">Lưu thông tin bản thân</button>
+          </form>
+        </div>
+
+        <div class="info-card">
+          <h2 style="font-size: 1.15rem; margin-bottom: 12px;">Thông Tin Trường Học (About School)</h2>
+          <form id="adminAboutSchoolForm" class="form-stack" style="margin-top: 0;">
+            <div class="form-group">
+              <label for="schoolNameInput">Tên trường</label>
+              <input type="text" id="schoolNameInput" class="input-control" required />
+            </div>
+            <div class="form-group">
+              <label for="schoolAddressInput">Địa chỉ</label>
+              <input type="text" id="schoolAddressInput" class="input-control" required />
+            </div>
+            <div class="form-group">
+              <label for="schoolMajorsInput">Ngành đào tạo</label>
+              <input type="text" id="schoolMajorsInput" class="input-control" />
+            </div>
+            <div class="form-group">
+              <label for="schoolOverviewInput">Giới thiệu & Môi trường học tập</label>
+              <textarea id="schoolOverviewInput" class="input-control" rows="4"></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--sm">Lưu thông tin trường học</button>
+          </form>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+  <script type="module" src="../js/admin.js"></script>
+</body>
+</html>

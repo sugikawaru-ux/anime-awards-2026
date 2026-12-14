@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Đăng Ký | ANIME AWARDS 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Orbitron:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/auth.css" />
+</head>
+<body>
+  <header class="navbar" id="mainNavbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="brand">
+        <span class="brand__badge">AA26</span>
+        <div class="brand__text">
+          <span class="brand__name">ANIME AWARDS</span>
+          <span class="brand__year">2026</span>
+        </div>
+      </a>
+      <button type="button" class="nav-toggle" id="navToggle" aria-label="Mở menu điều hướng" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-menu" id="navMenu" aria-label="Điều hướng chính">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about-me.html" class="nav-link">About Me</a></li>
+          <li><a href="about-school.html" class="nav-link">About School</a></li>
+          <li><a href="seasons.html" class="nav-link">Seasonal Anime</a></li>
+          <li><a href="explore.html" class="nav-link">Explore</a></li>
+          <li><a href="ranking.html" class="nav-link">Ranking</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="nav-auth" id="navAuthArea">
+          <a href="login.html" class="btn btn--neon" id="loginNavBtn">Đăng nhập</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="auth-wrapper">
+    <div class="auth-card">
+      <span class="pill">CREATE ACCOUNT</span>
+      <h1 class="auth-card__title">Đăng Ký Tài Khoản</h1>
+      <p class="auth-card__desc">
+        Tham gia đánh giá và bình chọn anime hay nhất năm 2026. Tài khoản email cần xác minh trước khi đánh giá và bình luận.
+      </p>
+
+      <div class="status-banner" id="authStatusBanner" role="status"></div>
+
+      <form class="form-stack" id="registerForm">
+        <div class="form-group">
+          <label for="regUsername">Tên người dùng</label>
+          <input type="text" id="regUsername" class="input-control" placeholder="Nhập tên hiển thị" required />
+        </div>
+
+        <div class="form-group">
+          <label for="regEmail">Email</label>
+          <input type="email" id="regEmail" class="input-control" placeholder="tenban@example.com" required />
+        </div>
+
+        <div class="form-group">
+          <label for="regPassword">Mật khẩu</label>
+          <input type="password" id="regPassword" class="input-control" placeholder="Tối thiểu 6 ký tự" required />
+        </div>
+
+        <div class="form-group">
+          <label for="regConfirmPassword">Nhập lại mật khẩu</label>
+          <input type="password" id="regConfirmPassword" class="input-control" placeholder="Nhập lại mật khẩu" required />
+        </div>
+
+        <button type="submit" class="btn btn--primary" style="width: 100%;">
+          Đăng ký bằng Email
+        </button>
+      </form>
+
+      <div class="divider-text">Hoặc</div>
+
+      <button type="button" class="btn btn--outline" id="googleRegisterBtn" style="width: 100%;">
+        Đăng ký / Tiếp tục với Google
+      </button>
+
+      <div class="auth-footer-links">
+        <span>Đã có tài khoản? <a href="login.html">Đăng nhập ngay</a></span>
+      </div>
+    </div>
+  </main>
+
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script type="module" src="js/navigation.js"></script>
+  <script type="module" src="js/auth.js"></script>
+</body>
+</html>

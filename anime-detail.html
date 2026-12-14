@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chi Tiết Anime | ANIME AWARDS 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Orbitron:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar" id="mainNavbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="brand">
+        <span class="brand__badge">AA26</span>
+        <div class="brand__text">
+          <span class="brand__name">ANIME AWARDS</span>
+          <span class="brand__year">2026</span>
+        </div>
+      </a>
+
+      <button type="button" class="nav-toggle" id="navToggle" aria-label="Mở menu điều hướng" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Điều hướng chính">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about-me.html" class="nav-link">About Me</a></li>
+          <li><a href="about-school.html" class="nav-link">About School</a></li>
+          <li><a href="seasons.html" class="nav-link">Seasonal Anime</a></li>
+          <li><a href="explore.html" class="nav-link">Explore</a></li>
+          <li><a href="ranking.html" class="nav-link">Ranking</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="nav-auth" id="navAuthArea">
+          <a href="login.html" class="btn btn--neon" id="loginNavBtn">Đăng nhập</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <span class="pill" id="detailSeasonPill">SEASON 2026</span>
+        <h1 class="page-header__title" id="detailTitle">Đang tải thông tin anime...</h1>
+        <p class="page-header__desc" id="detailGenresText"></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="detail-layout" id="animeDetailContainer">
+          <!-- Render thông tin chi tiết anime bằng js/anime-detail.js -->
+        </div>
+
+        <!-- Khối đánh giá 1-10 & bình luận -->
+        <div class="info-card comment-box" id="interactionSection">
+          <span class="section__tag">COMMUNITY REVIEW & DISCUSSION</span>
+          <h2 class="section__title" style="font-size: 1.35rem;">Đánh Giá (1 - 10) & Bình Luận</h2>
+          <p class="sample-notice" style="margin-top: 4px;">
+            Thông tin tác phẩm, điểm đánh giá (1 - 10) và bình luận được đồng bộ trực tiếp với Firestore.
+          </p>
+
+          <!-- Chấm điểm 1 - 10 -->
+          <div style="margin-top: 18px;">
+            <strong id="userRatingStatus">Chọn điểm đánh giá của bạn (1 - 10):</strong>
+            <div class="rating-controls" id="scoreButtonsGroup" role="group" aria-label="Chấm điểm từ 1 đến 10"></div>
+            <div style="margin-top: 10px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center;">
+              <button type="button" class="btn btn--primary btn--sm" id="submitRatingBtn">
+                Gửi / Cập nhật điểm
+              </button>
+              <span id="selectedScoreHint" style="font-size: 0.85rem; color: var(--accent-cyan);"></span>
+            </div>
+          </div>
+
+          <!-- Form thêm / sửa bình luận -->
+          <form class="comment-form" id="commentForm">
+            <label for="commentAuthorInput" style="font-size: 0.86rem; font-weight: 600;">
+              Tên hiển thị của bạn
+            </label>
+            <input
+              type="text"
+              id="commentAuthorInput"
+              class="input-control"
+              placeholder="Ví dụ: Minh Khoa (hoặc tự động lấy từ tài khoản đã đăng nhập)"
+              maxlength="50"
+            />
+
+            <label for="commentTextarea" style="font-size: 0.86rem; font-weight: 600;">
+              Nội dung bình luận
+            </label>
+            <textarea
+              id="commentTextarea"
+              class="input-control"
+              rows="3"
+              placeholder="Chia sẻ cảm nhận của bạn về cốt truyện, hình ảnh, âm thanh..."
+              maxlength="800"
+              required
+            ></textarea>
+
+            <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+              <button type="submit" class="btn btn--primary btn--sm" id="commentSubmitBtn">
+                Đăng bình luận
+              </button>
+              <button type="button" class="btn btn--outline btn--sm" id="cancelEditCommentBtn" style="display: none;">
+                Hủy chỉnh sửa
+              </button>
+            </div>
+          </form>
+
+          <!-- Danh sách bình luận -->
+          <div class="comment-list" id="commentList"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__bottom">
+      <p>© 2026 ANIME AWARDS 2026 — Trang chi tiết anime, đánh giá và bình luận.</p>
+    </div>
+  </footer>
+
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script type="module" src="js/navigation.js"></script>
+  <script type="module" src="js/anime-detail.js"></script>
+</body>
+</html>

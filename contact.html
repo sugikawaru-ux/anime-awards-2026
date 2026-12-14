@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | ANIME AWARDS 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Orbitron:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/auth.css" />
+</head>
+<body>
+  <header class="navbar" id="mainNavbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="brand">
+        <span class="brand__badge">AA26</span>
+        <div class="brand__text">
+          <span class="brand__name">ANIME AWARDS</span>
+          <span class="brand__year">2026</span>
+        </div>
+      </a>
+      <button type="button" class="nav-toggle" id="navToggle" aria-label="Mở menu điều hướng" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-menu" id="navMenu" aria-label="Điều hướng chính">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about-me.html" class="nav-link">About Me</a></li>
+          <li><a href="about-school.html" class="nav-link">About School</a></li>
+          <li><a href="seasons.html" class="nav-link">Seasonal Anime</a></li>
+          <li><a href="explore.html" class="nav-link">Explore</a></li>
+          <li><a href="ranking.html" class="nav-link">Ranking</a></li>
+          <li><a href="contact.html" class="nav-link active">Contact</a></li>
+        </ul>
+        <div class="nav-auth" id="navAuthArea">
+          <a href="login.html" class="btn btn--neon" id="loginNavBtn">Đăng nhập</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <span class="pill">GET IN TOUCH</span>
+        <h1 class="page-header__title">Liên Hệ & Góp Ý</h1>
+        <p class="page-header__desc">
+          Gửi phản hồi, đề xuất anime mùa 2026 hoặc yêu cầu hỗ trợ. Tin nhắn sẽ được lưu vào Firestore để Admin xử lý.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="max-width: 680px;">
+        <div class="info-card">
+          <div class="status-banner" id="contactStatusBanner" role="status"></div>
+
+          <form class="form-stack" id="contactForm">
+            <div class="form-group">
+              <label for="contactFullName">Họ và tên</label>
+              <input type="text" id="contactFullName" class="input-control" placeholder="Nhập họ tên của bạn" required />
+            </div>
+
+            <div class="form-group">
+              <label for="contactEmail">Email liên hệ</label>
+              <input type="email" id="contactEmail" class="input-control" placeholder="tenban@example.com" required />
+            </div>
+
+            <div class="form-group">
+              <label for="contactSubject">Chủ đề</label>
+              <input type="text" id="contactSubject" class="input-control" placeholder="Ví dụ: Đề xuất thêm anime Fall 2026" required />
+            </div>
+
+            <div class="form-group">
+              <label for="contactMessage">Nội dung</label>
+              <textarea
+                id="contactMessage"
+                class="input-control"
+                rows="5"
+                placeholder="Nhập nội dung chi tiết..."
+                maxlength="1500"
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary" id="contactSubmitBtn">
+              Gửi tin nhắn liên hệ
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__bottom">
+      <p>© 2026 ANIME AWARDS 2026 — Kênh liên hệ & tiếp nhận góp ý.</p>
+    </div>
+  </footer>
+
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script type="module" src="js/navigation.js"></script>
+  <script type="module" src="js/contact.js"></script>
+</body>
+</html>
