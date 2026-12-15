@@ -6,8 +6,8 @@ import { doc, getDoc } from "https://www.gstatic.com/firebasejs/10.14.1/firebase
 import { db, isFirebaseConfigured } from "./firebase-config.js";
 
 const DEFAULT_SCHOOL_INFO = {
-  schoolName: "Trường Đại Học Công Nghệ & Truyền Thông (Dữ liệu mẫu)",
-  shortName: "UTCM",
+  schoolName: "Trường Đại học Hải Phòng",
+  shortName: "HPUni",
   logo: "images/logo/school-logo.png",
   campusBanner: "images/banners/school-campus.jpg",
   address: "171 Phan Đăng Lưu",
@@ -15,7 +15,7 @@ const DEFAULT_SCHOOL_INFO = {
   overview:
     "Cơ sở đào tạo định hướng ứng dụng thực tiễn, chú trọng kỹ năng phân tích hệ thống, phát triển phần mềm, công nghệ web hiện đại và làm việc nhóm theo dự án.",
   environment:
-    "Phòng thực hành máy tính trang bị cấu hình phù hợp cho lập trình web, cơ sở dữ liệu và triển khai ứng dụng; giảng viên đồng hành sát sao qua các bài tập lớn và đồ án học phần.",
+    "Máy tính xách tay cá nhân trang bị cấu hình phù hợp cho lập trình web, cơ sở dữ liệu và triển khai ứng dụng; giảng viên đồng hành sát sao qua các bài tập lớn và đồ án học phần.",
   majors: [
     "Công nghệ thông tin",
     "Kỹ thuật phần mềm",
