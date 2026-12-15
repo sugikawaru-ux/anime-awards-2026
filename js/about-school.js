@@ -10,8 +10,8 @@ const DEFAULT_SCHOOL_INFO = {
   shortName: "UTCM",
   logo: "images/logo/school-logo.png",
   campusBanner: "images/banners/school-campus.jpg",
-  address: "Số 123 Đường Công Nghệ, Quận Trung Tâm (Cập nhật địa chỉ trường thật)",
-  website: "https://example.edu.vn",
+  address: "171 Phan Đăng Lưu",
+  website: "https://dhhp.edu.vn/",
   overview:
     "Cơ sở đào tạo định hướng ứng dụng thực tiễn, chú trọng kỹ năng phân tích hệ thống, phát triển phần mềm, công nghệ web hiện đại và làm việc nhóm theo dự án.",
   environment:
